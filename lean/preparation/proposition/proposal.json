@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For the\nfour-element posetP0 ={x≺w, z≺y, z≺w} , R(P0) = 5\n4. With13isolated points added,\nR = 255\n256 < 1.",
+      "id": "main",
+      "lean_fragment": "(∃ (s B : Finset (Fin 17 × Fin 17)) (x y z w : Fin 17 × Fin 17),\n    FourWithIsolates s B x y z w) ∧\n  ∀ (α : Type) [DecidableEq α] [PartialOrder α]\n    (s B : Finset α) (x y z w : α), FourWithIsolates s B x y z w →\n    Endpoints (s ∪ B) x y ∧ Incomp x y ∧\n    R s x y = 5 / 4 ∧ R (s ∪ B) x y = 255 / 256 ∧ R (s ∪ B) x y < 1",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-37d26a18370621deb6b1554eb927c042466238b8",
+  "reading": {
+    "en": {
+      "contribution": "A four-element example with isolated points shows that the first and last position events may be negatively correlated.",
+      "credit": "Benoît Vignali gives the example and computes both ratios. The product representation is an auxiliary witness supplied here.",
+      "motivation": "Exhibit the failure of positive correlation for the first and last positions.",
+      "statement": "Take the four-element order $P_0$ with precisely $x<w$, $z<y$, $z<w$ as strict relations. Adjoin an unrelated antichain $B$ of size thirteen. In every such realization $x,y$ are incomparable minimal and maximal elements respectively, $R(P_0)=5/4$ and $R(P_0\\sqcup B)=255/256<1$. To witness existence the formalization also realizes the pattern inside the product of two chains of size seventeen.",
+      "title": "Negative correlation after adding isolated vertices"
+    },
+    "zh": {
+      "contribution": "在四元偏序中添入孤立点，得到首尾位置事件负相关的例子。",
+      "credit": "Benoît Vignali 给出反例和两个比值。乘积序表示是本次形式化补充的存在性见证。",
+      "motivation": "给出首位与末位事件不具有正相关性的反例。",
+      "statement": "设四元偏序 $P_0$ 的严格关系恰为 $x<w$、$z<y$、$z<w$。添入与之无关的十三元反链 $B$。在任意这样的构型中，$x,y$ 分别为极小元和极大元且不可比，$R(P_0)=5/4$，$R(P_0\\sqcup B)=255/256<1$。为见证存在性，形式化还要求在两条十七元链的乘积中实现这一构型。",
+      "title": "添入孤立元后出现的负相关"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-162701-FD55-NegativeCorrelationWithIsolatedElements",
+  "review_scope": {
+    "boundary_cases": "Take x=(0,15), y=(3,14), z=(1,13), w=(2,16) and B={(4+i,12−i) | 0≤i≤12}. The four counts on P₀ are 5, 2, 2 and 1.",
+    "correspondence": {
+      "conclusion": "Take the four-element order $P_0$ with precisely $x<w$, $z<y$, $z<w$ as strict relations. Adjoin an unrelated antichain $B$ of size thirteen. In every such realization $x,y$ are incomparable minimal and maximal elements respectively, $R(P_0)=5/4$ and $R(P_0\\sqcup B)=255/256<1$. To witness existence the formalization also realizes the pattern inside the product of two chains of size seventeen.",
+      "correspondence": "The two Finset erasures are induced deletions. Division uses real numbers. Every finite partial order has a linear extension, so both factors in the denominator are positive. Take x=(0,15), y=(3,14), z=(1,13), w=(2,16) and B={(4+i,12−i) | 0≤i≤12}. The four counts on P₀ are 5, 2, 2 and 1. The coordinates are a witness chosen for the formalization. Vignali specifies the abstract order and the extension ratios.",
+      "definitions": "LinExt uses bijections from the finite subset to the initial segment of natural numbers respecting strict order. numLE counts them via Nat.card. R uses the two endpoint deletions and their joint deletion. FourWithIsolates specifies all strict relations on the core and makes B a separate antichain.",
+      "hypotheses": "The concrete existence conjunct only fixes coordinates for an example. The calculation ranges over every realization of the prescribed pattern.",
+      "reviewer": "site-review-zERoo85FFGoYFGnTNl8-6VPPOoUJSBqfDO0TdW6HP3w",
+      "scope": "Section 6, Remark 3, page 4, isolated vertices in the pinned edition.",
+      "source_statement": "Take the four-element order $P_0$ with precisely $x<w$, $z<y$, $z<w$ as strict relations. Adjoin an unrelated antichain $B$ of size thirteen. In every such realization $x,y$ are incomparable minimal and maximal elements respectively, $R(P_0)=5/4$ and $R(P_0\\sqcup B)=255/256<1$."
+    },
+    "dependencies": "Definitions of finite orders and endpoint ratios on pages 1 and 2. The target assumes no correlation theorem. The written argument is cited separately.",
+    "domains": "Let $e(S)$ count linear extensions of a finite poset $S$, with $e(\\varnothing)=1$. Let $n=|P|\\ge 2$ and let $x,y$ be distinct, respectively minimal and maximal in $P$. All deletions are induced orders. Put $R(P;x,y)=e(P)e(P-x-y)/(e(P-x)e(P-y))$ and $r(P;x,y)=(n-1)R(P;x,y)/n$. Suppress $x,y$ when fixed.",
+    "nonvacuity": "Take x=(0,15), y=(3,14), z=(1,13), w=(2,16) and B={(4+i,12−i) | 0≤i≤12}. The four counts on P₀ are 5, 2, 2 and 1.",
+    "preparer": "site-publication-37d26a18370621deb6b1554eb927c042466238b8",
+    "reviewer": "site-review-zERoo85FFGoYFGnTNl8-6VPPOoUJSBqfDO0TdW6HP3w",
+    "source_sha256": "eac2bac8e777c693cdfca29e732e1081138a91ce0ce988982e41e6d14a8edace",
+    "target_digest": "1e8e05b5eb31b7083ba59ec7a3701741859e6fca80518b00b8e6350f4d1e275b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Benoît Vignali"
+    ],
+    "locator": "Section 6, Remark 3, page 4, isolated vertices",
+    "path": "README.md",
+    "prior_credit": "Benoît Vignali gives the example and computes both ratios. The product representation is an auxiliary witness supplied here.",
+    "revision": "37d26a18370621deb6b1554eb927c042466238b8",
+    "sha256": "eac2bac8e777c693cdfca29e732e1081138a91ce0ce988982e41e6d14a8edace"
+  },
+  "source_digest": "eac2bac8e777c693cdfca29e732e1081138a91ce0ce988982e41e6d14a8edace",
+  "sources": {
+    "README.md": {
+      "sha256": "eac2bac8e777c693cdfca29e732e1081138a91ce0ce988982e41e6d14a8edace"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Real.Basic\nimport Mathlib.SetTheory.Cardinal.Finite\nimport Mathlib.Data.Fintype.EquivFin\nimport Mathlib.Data.Nat.Choose.Basic\nimport Mathlib.Data.Finset.Lattice.Union\nimport Mathlib.Logic.Relation\n\nvariable {α : Type} [PartialOrder α]\n\ndef LinExt (s : Finset α) : Type :=\n  {g : s ≃ Fin s.card // ∀ i j : s, (i : α) < (j : α) → g i < g j}\n\nnoncomputable def numLE (s : Finset α) : ℕ := Nat.card (LinExt s)\n\ndef Endpoints (s : Finset α) (x y : α) : Prop :=\n  x ∈ s ∧ y ∈ s ∧ x ≠ y ∧\n  (∀ z ∈ s, ¬ z < x) ∧ (∀ z ∈ s, ¬ y < z)\n\ndef Incomp (x y : α) : Prop := ¬ x ≤ y ∧ ¬ y ≤ x\n\ndef Separate (s t : Finset α) : Prop :=\n  Disjoint s t ∧ ∀ a ∈ s, ∀ b ∈ t, Incomp a b\n\nvariable [DecidableEq α]\n\ndef sQ (s : Finset α) (x y : α) : Finset α := (s.erase x).erase y\n\nnoncomputable def R (s : Finset α) (x y : α) : ℝ :=\n  ((numLE s : ℝ) * numLE (sQ s x y)) /\n    ((numLE (s.erase x) : ℝ) * numLE (s.erase y))\n\ndef FourWithIsolates (s B : Finset α) (x y z w : α) : Prop :=\n  s = {x, y, z, w} ∧ s.card = 4 ∧\n  (∀ a ∈ s, ∀ b ∈ s, a < b ↔\n    (a = x ∧ b = w) ∨ (a = z ∧ b = y) ∨ (a = z ∧ b = w)) ∧\n  B.card = 13 ∧ Separate s B ∧ (∀ a ∈ B, ∀ b ∈ B, ¬ a < b)\n\ndef wishpool_target_prop : Prop :=\n  (∃ (s B : Finset (Fin 17 × Fin 17)) (x y z w : Fin 17 × Fin 17),\n    FourWithIsolates s B x y z w) ∧\n  ∀ (α : Type) [DecidableEq α] [PartialOrder α]\n    (s B : Finset α) (x y z w : α), FourWithIsolates s B x y z w →\n    Endpoints (s ∪ B) x y ∧ Incomp x y ∧\n    R s x y = 5 / 4 ∧ R (s ∪ B) x y = 255 / 256 ∧ R (s ∪ B) x y < 1\n",
+    "state": "preparing",
+    "target_digest": "1e8e05b5eb31b7083ba59ec7a3701741859e6fca80518b00b8e6350f4d1e275b"
+  },
+  "target_id": "proposition"
+}
