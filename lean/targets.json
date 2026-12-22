@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261222-162701-FD55-NegativeCorrelationWithIsolatedElements",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "1e8e05b5eb31b7083ba59ec7a3701741859e6fca80518b00b8e6350f4d1e275b",
+      "source": {
+        "revision": "37d26a18370621deb6b1554eb927c042466238b8",
+        "path": "README.md",
+        "sha256": "eac2bac8e777c693cdfca29e732e1081138a91ce0ce988982e41e6d14a8edace",
+        "authors": [
+          "Benoît Vignali"
+        ],
+        "locator": "Section 6, Remark 3, page 4, isolated vertices",
+        "prior_credit": "Benoît Vignali gives the example and computes both ratios. The product representation is an auxiliary witness supplied here."
+      },
+      "reading": {
+        "en": {
+          "statement": "Take the four-element order $P_0$ with precisely $x<w$, $z<y$, $z<w$ as strict relations. Adjoin an unrelated antichain $B$ of size thirteen. In every such realization $x,y$ are incomparable minimal and maximal elements respectively, $R(P_0)=5/4$ and $R(P_0\\sqcup B)=255/256<1$. To witness existence the formalization also realizes the pattern inside the product of two chains of size seventeen.",
+          "title": "Negative correlation after adding isolated vertices",
+          "value": "Exhibit the failure of positive correlation for the first and last positions."
+        },
+        "zh": {
+          "statement": "设四元偏序 $P_0$ 的严格关系恰为 $x<w$、$z<y$、$z<w$。添入与之无关的十三元反链 $B$。在任意这样的构型中，$x,y$ 分别为极小元和极大元且不可比，$R(P_0)=5/4$，$R(P_0\\sqcup B)=255/256<1$。为见证存在性，形式化还要求在两条十七元链的乘积中实现这一构型。",
+          "title": "添入孤立元后出现的负相关",
+          "value": "给出首位与末位事件不具有正相关性的反例。"
+        }
+      }
+    }
+  }
 }
