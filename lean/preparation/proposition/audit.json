@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The four-point cardinality ensures the named elements are distinct; the added set has exactly thirteen distinct isolates, giving total order seventeen and nonzero denominators.",
+      "clause": "main",
+      "conclusion": "Exhaustive permutation enumeration gives extension counts five, one, two and two for the four-point order and its deletions. Their quotient is five quarters. The disjoint union factor becomes fifty-one sixty-fourths, giving two hundred fifty-five two hundred fifty-sixths.",
+      "definitions": "LinExt uses order-preserving bijections from the finite induced subtype to a finite initial segment. Every finite partial order has a linear extension and the empty order has exactly one, so the ratios on the stated endpoints have positive denominators. FourWithIsolates fixes precisely the three strict relations, four distinct vertices, a disjoint thirteen-element antichain and no cross relations.",
+      "dependencies": "Mathlib product order, finite sets and natural cardinalities model this construction. I independently enumerated the four-point order and checked every comparison in the explicit witness in a small integer program.",
+      "hypotheses": "The given relations force the first named endpoint to be minimal, the second maximal, and the two incomparable. No extra comparison among the four named vertices is allowed.",
+      "nonvacuity": "The explicit product witness uses coordinates fourteen-zero, thirteen-three, thirteen-one and fifteen-two for the four named vertices respectively. The thirteen points with first coordinate zero through twelve and second coordinate sixteen minus the first are isolated from all four and each other.",
+      "quantifiers": "The proposition both demands a concrete realization in the product of two seventeen-element chains and quantifies over every finite induced realization of exactly the named pattern and isolated set.",
+      "scope_and_credit": "Benoit Vignali, fixed first edition, Section 6. The main weak bound and equality case are credited to the author and the underlying Chan and Pak question as specified in the introduction and Appendix A.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1c12d2f0e3dc8685685f0042989b0c966949676282e8d99f111455c3221a3f37",
+  "repository": "lean4human/L4H-20261222-162701-FD55-NegativeCorrelationWithIsolatedElements",
+  "reviewer_operation": "site-review-zERoo85FFGoYFGnTNl8-6VPPOoUJSBqfDO0TdW6HP3w",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Direct permutation enumeration for the four named vertices gave counts five, one, two and two for the whole order, the order without both endpoints, and the two single deletions. The ordinary ratio is five quarters. The thirteen isolated points give the specified ratio by the disjoint-union identity. The explicit product-order construction was independently checked. All corresponding hypotheses, finite orders, counting functions, conclusion and boundary cases are present in the standalone Lean statement.",
+  "source_digest": "eac2bac8e777c693cdfca29e732e1081138a91ce0ce988982e41e6d14a8edace",
+  "target_id": "proposition"
+}

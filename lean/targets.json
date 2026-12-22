@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "1e8e05b5eb31b7083ba59ec7a3701741859e6fca80518b00b8e6350f4d1e275b",
-      "source": {
-        "revision": "37d26a18370621deb6b1554eb927c042466238b8",
-        "path": "README.md",
-        "sha256": "eac2bac8e777c693cdfca29e732e1081138a91ce0ce988982e41e6d14a8edace",
-        "authors": [
-          "Benoît Vignali"
-        ],
-        "locator": "Section 6, Remark 3, page 4, isolated vertices",
-        "prior_credit": "Benoît Vignali gives the example and computes both ratios. The product representation is an auxiliary witness supplied here."
-      },
       "reading": {
         "en": {
           "statement": "Take the four-element order $P_0$ with precisely $x<w$, $z<y$, $z<w$ as strict relations. Adjoin an unrelated antichain $B$ of size thirteen. In every such realization $x,y$ are incomparable minimal and maximal elements respectively, $R(P_0)=5/4$ and $R(P_0\\sqcup B)=255/256<1$. To witness existence the formalization also realizes the pattern inside the product of two chains of size seventeen.",
@@ -35,7 +23,43 @@
           "title": "添入孤立元后出现的负相关",
           "value": "给出首位与末位事件不具有正相关性的反例。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Take x=(0,15), y=(3,14), z=(1,13), w=(2,16) and B={(4+i,12−i) | 0≤i≤12}. The four counts on P₀ are 5, 2, 2 and 1.",
+        "correspondence": {
+          "conclusion": "Take the four-element order $P_0$ with precisely $x<w$, $z<y$, $z<w$ as strict relations. Adjoin an unrelated antichain $B$ of size thirteen. In every such realization $x,y$ are incomparable minimal and maximal elements respectively, $R(P_0)=5/4$ and $R(P_0\\sqcup B)=255/256<1$. To witness existence the formalization also realizes the pattern inside the product of two chains of size seventeen.",
+          "correspondence": "The two Finset erasures are induced deletions. Division uses real numbers. Every finite partial order has a linear extension, so both factors in the denominator are positive. Take x=(0,15), y=(3,14), z=(1,13), w=(2,16) and B={(4+i,12−i) | 0≤i≤12}. The four counts on P₀ are 5, 2, 2 and 1. The coordinates are a witness chosen for the formalization. Vignali specifies the abstract order and the extension ratios.",
+          "definitions": "LinExt uses bijections from the finite subset to the initial segment of natural numbers respecting strict order. numLE counts them via Nat.card. R uses the two endpoint deletions and their joint deletion. FourWithIsolates specifies all strict relations on the core and makes B a separate antichain.",
+          "hypotheses": "The concrete existence conjunct only fixes coordinates for an example. The calculation ranges over every realization of the prescribed pattern.",
+          "reviewer": "site-review-zERoo85FFGoYFGnTNl8-6VPPOoUJSBqfDO0TdW6HP3w",
+          "scope": "Section 6, Remark 3, page 4, isolated vertices in the pinned edition.",
+          "source_statement": "Take the four-element order $P_0$ with precisely $x<w$, $z<y$, $z<w$ as strict relations. Adjoin an unrelated antichain $B$ of size thirteen. In every such realization $x,y$ are incomparable minimal and maximal elements respectively, $R(P_0)=5/4$ and $R(P_0\\sqcup B)=255/256<1$."
+        },
+        "dependencies": "Definitions of finite orders and endpoint ratios on pages 1 and 2. The target assumes no correlation theorem. The written argument is cited separately.",
+        "domains": "Let $e(S)$ count linear extensions of a finite poset $S$, with $e(\\varnothing)=1$. Let $n=|P|\\ge 2$ and let $x,y$ be distinct, respectively minimal and maximal in $P$. All deletions are induced orders. Put $R(P;x,y)=e(P)e(P-x-y)/(e(P-x)e(P-y))$ and $r(P;x,y)=(n-1)R(P;x,y)/n$. Suppress $x,y$ when fixed.",
+        "evidence": {
+          "audit_sha256": "a93cd9905f41045198bbd6e8cbc654617099ae2c5189c9262293cb1f3de01575",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1c12d2f0e3dc8685685f0042989b0c966949676282e8d99f111455c3221a3f37"
+        },
+        "nonvacuity": "Take x=(0,15), y=(3,14), z=(1,13), w=(2,16) and B={(4+i,12−i) | 0≤i≤12}. The four counts on P₀ are 5, 2, 2 and 1.",
+        "preparer": "site-publication-37d26a18370621deb6b1554eb927c042466238b8",
+        "reviewer": "site-review-zERoo85FFGoYFGnTNl8-6VPPOoUJSBqfDO0TdW6HP3w",
+        "source_sha256": "eac2bac8e777c693cdfca29e732e1081138a91ce0ce988982e41e6d14a8edace",
+        "target_digest": "1e8e05b5eb31b7083ba59ec7a3701741859e6fca80518b00b8e6350f4d1e275b"
+      },
+      "source": {
+        "authors": [
+          "Benoît Vignali"
+        ],
+        "locator": "Section 6, Remark 3, page 4, isolated vertices",
+        "path": "README.md",
+        "prior_credit": "Benoît Vignali gives the example and computes both ratios. The product representation is an auxiliary witness supplied here.",
+        "revision": "37d26a18370621deb6b1554eb927c042466238b8",
+        "sha256": "eac2bac8e777c693cdfca29e732e1081138a91ce0ce988982e41e6d14a8edace"
+      },
+      "state": "ready",
+      "target_digest": "1e8e05b5eb31b7083ba59ec7a3701741859e6fca80518b00b8e6350f4d1e275b"
     }
   }
 }
